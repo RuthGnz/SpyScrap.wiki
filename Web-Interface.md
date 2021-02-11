@@ -1,7 +1,11 @@
 # Web Interface 
+![alt text](./GUI.png)
 
-## Installation
+## Prerequisites
 
+Docker and docker-compose
+
+### Installation
 ```bash
 cd web
 docker-compose up
