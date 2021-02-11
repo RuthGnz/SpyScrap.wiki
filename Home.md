@@ -17,6 +17,6 @@ It uses Selenium for scraping in different sites such as Google Yandex. It takes
 ![how it works](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/01-wiki.png)
 
 SpyScrap is divided in two modules that can be used separately:
-1. CLI: The main purpose is to collect information about a specific user. You can provide several information to the tool. The only parameter that is compulsory is the name, name and surname or nickname of the person to find. You can also provide an image, in this case the tool with use ML to filter de data according to the biometric information.
+1. **CLI:** The main purpose is to collect information about a specific user. You can provide several information to the tool. The only parameter that is compulsory is the name, name and surname or nickname of the person to find. You can also provide an image, in this case the tool with use ML to filter de data according to the biometric information.
 
-2. Web Interface: The aim of this component is to easy the use of the tool through a GUI. At the backend it uses the core of the CLI. This module can search in several sources at the same time and provides a total score indicating the exposition of the target's exposure on the Internet.
+2. **Web Interface:** The aim of this component is to easy the use of the tool through a GUI. At the backend it uses the core of the CLI. This module can search in several sources at the same time and provides a total score indicating the exposition of the target's exposure on the Internet.
