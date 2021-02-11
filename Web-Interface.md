@@ -1,5 +1,5 @@
 # Web Interface 
-![alt text](./GUI.png)
+![alt text](https://github.com/RuthGnz/SpyScrap/blob/master/GUI.png)
 
 ## Prerequisites
 
