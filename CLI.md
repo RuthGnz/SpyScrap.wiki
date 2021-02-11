@@ -79,3 +79,6 @@ All the results are stored in the docker shared volume you must have configured 
  ```
 
 ## Results
+
+![](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/06-wiki.png)
+![](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/07-wiki.png)
