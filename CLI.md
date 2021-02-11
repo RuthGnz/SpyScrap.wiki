@@ -1,5 +1,7 @@
 # Command Line Interface
 
+![](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/05-wiki.png)
+
 # Installation
 ```bash
 docker build -t spyscrap .
