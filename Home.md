@@ -54,3 +54,8 @@ SpyScrap can search in different engines:
 * Twitter
 
 ![Social Networks](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/04-wiki.png)
+
+### Governmental Site
+
+BOE is a governmental site in Spain, where official information is published. 
+
