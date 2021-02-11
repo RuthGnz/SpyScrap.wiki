@@ -25,7 +25,7 @@ SpyScrap is divided in two modules that can be used separately:
 
 ### CLI
 
-![CLI ](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/02-wiki.png)
+![CLI](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/02-wiki.png)
 
 The CLI is dockerized to easy the deployment. Usage and installation can be found in the CLI page in the Wiki.
 
@@ -42,7 +42,15 @@ The GUI is dockerized to easy the deployment. Usage and installation can be foun
 SpyScrap can search in different engines:
 
 * Yandex:
-  * Russian Search Engine which provides facial reckognition. As inputs the user must provide an image or an image url. 
+  * Russian Search Engine which provides facial recognition. As inputs the user must provide an image or an image url. 
 * Google:
   * The user must provide a name or nickname. Optional but recommended an image can be provided.
 
+### Social Networks
+
+* Facebook
+* Instagram
+* Tinder
+* Twitter
+
+![Social Networks](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/03-wiki.png)
