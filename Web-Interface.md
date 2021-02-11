@@ -22,5 +22,9 @@ SpyScrap\web\data
 You will also find in this folder the results of all your searches on the web interface.
 
 ## Usage & Results
+![](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/08-wiki.png)
+![](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/09-wiki.png)
+![](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/10-wiki.png)
+![](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/11-wiki.png)
 
 
