@@ -9,9 +9,14 @@ SpyScrap is an OSINT tool. The main purpose is to collect information from diffe
 As a exceptional feature, the tool is able to calculate a final score which indicates the amount of public exposition an user has on the Internet. It has two different modules that can work independently: CLI and Web Interface. Both modules are built using docker and are easy to deploy.
 
 ## How it works
-It uses Selenium for scraping in different sites such as Google Yandex. It takes advantage of different APIs that are open to collect information. It downloads images and data and uses machine learning to identify the target person and filter the content using facial recognition. It uses Spacy for Natural Language processing.
+It uses Selenium for scraping in different sites such as Google Yandex. It takes advantage of different APIs that are open to collect information. It downloads images and data and uses machine learning to identify the target person and filter the content using facial recognition. It uses Spacy for Natural Language processing. With all the obtained information is posible to create a profile of the target user. 
 
 * Python API https://selenium-python.readthedocs.io/
 * https://spacy.io/
 
 ![how it works](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/01-wiki.png)
+
+SpyScrap is divided in two modules that can be used separately:
+1. CLI: The main purpose is to collect information about a specific user. You can provide several information to the tool. The only parameter that is compulsory is the name, name and surname or nickname of the person to find. You can also provide an image, in this case the tool with use ML to filter de data according to the biometric information.
+
+2. Web Interface: The aim of this component is to easy the use of the tool through a GUI. At the backend it uses the core of the CLI. This module can search in several sources at the same time and provides a total score indicating the exposition of the target's exposure on the Internet.
