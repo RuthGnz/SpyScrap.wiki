@@ -25,7 +25,11 @@ SpyScrap is divided in two modules that can be used separately:
 
 ### CLI
 
+![CLI ](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/02-wiki.png)
+
 ### Web Interface
+
+![GUI](![CLI ](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/03-wiki.png))
 
 ## Information Sources
 
