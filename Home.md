@@ -27,9 +27,13 @@ SpyScrap is divided in two modules that can be used separately:
 
 ![CLI ](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/02-wiki.png)
 
+The CLI is dockerized to easy the deployment. Usage and installation can be found in the CLI page in the Wiki.
+
 ### Web Interface
 
 ![GUI](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/03-wiki.png)
+
+The GUI is dockerized to easy the deployment. Usage and installation can be found in the Web Interface page in the Wiki.
 
 ## Information Sources
 
