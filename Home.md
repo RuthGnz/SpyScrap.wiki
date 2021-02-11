@@ -10,4 +10,5 @@ As a exceptional feature, the tool is able to calculate a final score which indi
 
 ## How it works
 It uses Selenium for scraping in different sites such as Google Yandex. It takes advantage of different APIs that are open to collect information. It downloads images and data and uses machine learning to identify the target person and filter the content using facial recognition.
+
 ![how it works](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/01-wiki.png)
