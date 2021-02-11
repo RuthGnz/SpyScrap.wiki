@@ -1,1 +1,18 @@
-TODO
+# Web Interface 
+
+## Installation
+
+```bash
+cd web
+docker-compose up
+```
+Once the images are built, open the browser:
+```
+http:\\localhost
+```
+For searching in Tinder you must put the database.db file created using the CLI in the volume inside the folder:
+
+```
+SpyScrap\web\data
+```
+You will also find in this folder the results of all your searches on the web interface.
