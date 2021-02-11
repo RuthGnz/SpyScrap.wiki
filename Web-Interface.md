@@ -20,3 +20,7 @@ For searching in Tinder you must put the database.db file created using the CLI 
 SpyScrap\web\data
 ```
 You will also find in this folder the results of all your searches on the web interface.
+
+## Usage & Results
+
+
