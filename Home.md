@@ -53,4 +53,4 @@ SpyScrap can search in different engines:
 * Tinder
 * Twitter
 
-![Social Networks](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/03-wiki.png)
+![Social Networks](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/04-wiki.png)
