@@ -29,7 +29,7 @@ SpyScrap is divided in two modules that can be used separately:
 
 ### Web Interface
 
-![GUI](![CLI ](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/03-wiki.png))
+![GUI](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/03-wiki.png)
 
 ## Information Sources
 
