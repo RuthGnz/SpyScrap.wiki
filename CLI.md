@@ -1,4 +1,4 @@
-#CLI 
+# Command Line Interface
 
 # Installation
 ```bash
