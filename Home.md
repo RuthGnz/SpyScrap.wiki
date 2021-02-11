@@ -41,19 +41,8 @@ The GUI is dockerized to easy the deployment. Usage and installation can be foun
 
 SpyScrap can search in different engines:
 
-* Yandex 
-> Inputs:
-Imágen conocida
-Outputs:
-Imágenes y urls
-Google (Search Photos)
-Inputs:
-Nombre
-Imágen conocida
-Outputs:
-Imágenes y urls
-NLP
+* Yandex:
+  * Russian Search Engine which provides facial reckognition. As inputs the user must provide an image or an image url. 
+* Google:
+  * The user must provide a name or nickname. Optional but recommended an image can be provided.
 
-***
-
-***
