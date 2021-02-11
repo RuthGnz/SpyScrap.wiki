@@ -1,11 +1,11 @@
 # Web Interface 
 ![alt text](https://github.com/RuthGnz/SpyScrap/blob/master/GUI.png)
 
-## Prerequisites
 
-Docker and docker-compose
+## Installation
 
-### Installation
+Docker and docker-compose must be installed first.
+
 ```bash
 cd web
 docker-compose up
