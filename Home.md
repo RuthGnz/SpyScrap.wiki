@@ -38,3 +38,22 @@ The GUI is dockerized to easy the deployment. Usage and installation can be foun
 ## Information Sources
 
 ### Reverse Image Search
+
+SpyScrap can search in different engines:
+
+* Yandex 
+> Inputs:
+Imágen conocida
+Outputs:
+Imágenes y urls
+Google (Search Photos)
+Inputs:
+Nombre
+Imágen conocida
+Outputs:
+Imágenes y urls
+NLP
+
+***
+
+***
