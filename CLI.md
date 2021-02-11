@@ -2,7 +2,7 @@
 
 ![](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/05-wiki.png)
 
-# Installation
+##  Installation
 ```bash
 docker build -t spyscrap .
 docker run -ti -v /PATH/TO/SpyScrap/src/data:/spyscrap/data spyscrap  [options]
@@ -11,3 +11,4 @@ You must put the image you want to be used for facial recognition under the shar
 ```
 docker run -ti -v /Users/ruthgnz/Documents/osint/SpyScrap/src/data:/spyscrap/data sp  -t twitter -n "ruth gonzalez novillo" -i ./data/descarga.jpeg
 ```
+## Usage & Results
