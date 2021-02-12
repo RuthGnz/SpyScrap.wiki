@@ -2,7 +2,7 @@
 
 Welcome to the SpyScrap wiki!
 
-![Logo](https://github.com/RuthGnz/SpyScrap/blob/master/SpyScrap.png)
+![Logo](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/logo.png)
 
 ## Introduction
 SpyScrap is an OSINT tool. The main purpose is to collect information from different sources like Google, Tinder, Twitter and others. It combines facial recognition methods to filter the results and uses natural language processing for obtaining important entities from the website the user appears. The main strength is the use of machine learning algorithms for facial identification combined with scraping techniques across the Internet which helps to provide more accurate results.
