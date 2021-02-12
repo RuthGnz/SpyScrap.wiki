@@ -24,7 +24,9 @@ SpyScrap\web\data
 ```
 You will also find in this folder the results of all your searches on the web interface.
 
-## Usage & Results
+## Usage & Results Examples
+
+### Tinder
 
 Tinder is an special case for SpyScrap since you can search directly on the app. You must have used the CLI first to get the sqlite database and put it inside the docker volume on the GUI as the usage instructions indicates.
 
@@ -32,7 +34,10 @@ Tinder is an special case for SpyScrap since you can search directly on the app.
 
 However, once you have that configured you can start looking for people by name or by company, even you can put an image and wait if the person you are searching is on the social network.
 
+### Google
 ![](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/09-wiki.png)
+### Yandex
 ![](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/10-wiki.png)
+### Final Score
 ![](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/11-wiki.png)
 
