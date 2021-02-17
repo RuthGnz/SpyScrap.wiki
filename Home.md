@@ -59,3 +59,5 @@ SpyScrap can search in different engines:
 
 BOE is a governmental site in Spain, where official information is published. 
 
+![BOE](https://github.com/RuthGnz/SpyScrap/blob/master/wiki/12-wiki.png)
+
